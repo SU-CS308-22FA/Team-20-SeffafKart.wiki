@@ -1,4 +1,4 @@
 Welcome to the Team-20-SeffafKart wiki!
 Use Case diagram and Sequence Diagrams of Sprint 1
-![final create act](https://user-images.githubusercontent.com/95237937/203529662-c1afcaa9-b575-4874-8e53-4e70d1554e8c.png)
-![final user vote](https://user-images.githubusercontent.com/95237937/203529685-882da986-a9e4-4806-8563-39b1f1a82df0.png)
+![final create act](https://user-images.githubusercontent.com/95237937/203530193-5fc8a3f6-ec96-456c-b289-7f507de13a7a.png)
+![final user vote](https://user-images.githubusercontent.com/95237937/203530225-33e9954b-c970-4f85-b9a9-77456f4af580.png)
